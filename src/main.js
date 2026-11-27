@@ -17,7 +17,7 @@ document.querySelector('#app').innerHTML = `
   </header>
 
   <main>
-<section class="relative flex min-h-[80vh] flex-col items-center justify-center bg-cover bg-center px-6 text-center text-white" style="background-image: url('/images/forest.jpg')">
+<section class="relative flex min-h-[80vh] flex-col items-center justify-center bg-cover bg-center px-6 text-center text-white" style="background-image: url('./images/forest.jpg')">
 
   <div class="absolute inset-0 bg-black/60"></div>
 
@@ -69,16 +69,16 @@ document.querySelector('#app').innerHTML = `
 
   <div id="trending-row" class="flex gap-5 overflow-x-auto scroll-smooth pb-6">
 
-    <img src="/images/p1.jpg" alt="Movie poster 1" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p2.jpg" alt="Movie poster 2" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p3.jpg" alt="Movie poster 3" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p4.jpg" alt="Movie poster 4" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p5.jpg" alt="Movie poster 5" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p6.jpg" alt="Movie poster 6" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p7.jpg" alt="Movie poster 7" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p8.jpg" alt="Movie poster 8" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p9.jpg" alt="Movie poster 9" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
-    <img src="/images/p10.jpg" alt="Movie poster 10" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p1.jpg" alt="Movie poster 1" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p2.jpg" alt="Movie poster 2" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p3.jpg" alt="Movie poster 3" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p4.jpg" alt="Movie poster 4" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p5.jpg" alt="Movie poster 5" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p6.jpg" alt="Movie poster 6" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p7.jpg" alt="Movie poster 7" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p8.jpg" alt="Movie poster 8" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p9.jpg" alt="Movie poster 9" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p10.jpg" alt="Movie poster 10" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
 
   </div>
 
@@ -101,15 +101,15 @@ document.querySelector('#app').innerHTML = `
 
 <div id="popular-row" class="flex gap-5 overflow-x-auto scroll-smooth pb-6">
 
-    <img src="/images/p1.jpg" alt="Popular movie 1" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p1.jpg" alt="Popular movie 1" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
 
-    <img src="/images/p2.jpg" alt="Popular movie 2" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p2.jpg" alt="Popular movie 2" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
 
-    <img src="/images/p3.jpg" alt="Popular movie 3" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p3.jpg" alt="Popular movie 3" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
 
-    <img src="/images/p4.jpg" alt="Popular movie 4" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p4.jpg" alt="Popular movie 4" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
 
-    <img src="/images/p5.jpg" alt="Popular movie 5" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
+    <img src="./images/p5.jpg" alt="Popular movie 5" class="w-36 shrink-0 rounded-lg transition-transform duration-300 hover:scale-105 hover:z-10 md:w-52">
 
   </div>
 
